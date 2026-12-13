@@ -105,7 +105,7 @@ support-ticket-automation/
 
 ```bash
 git clone <your-repo-url>
-cd support-ticket-automation
+cd AI-Support-Ticket-Automation
 ```
 
 ### Create a Virtual Environment
